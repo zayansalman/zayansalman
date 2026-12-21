@@ -25,4 +25,4 @@ I build trading infrastructure, tools that connect Claude to everyday apps, and 
 
 [LinkedIn](https://linkedin.com/in/zayankhan)
 
-If something here saved you time, you can [buy me a coffee](https://buymeacoffee.com/zayansalman).
+If something here saved you time, you can [buy me a coffee](https://buymeacoffee.com/zayansalman) or [send a tip via PayPal](https://paypal.me/zayankhan).
