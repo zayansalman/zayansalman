@@ -24,3 +24,5 @@ I build trading infrastructure, tools that connect Claude to everyday apps, and 
 - [mixxx-for-traktor](https://github.com/zayansalman/mixxx-for-traktor): Traktor Kontrol S4 MK3 screens working on Mac
 
 [LinkedIn](https://linkedin.com/in/zayankhan)
+
+If something here saved you time, you can [buy me a coffee](https://buymeacoffee.com/zayansalman).
