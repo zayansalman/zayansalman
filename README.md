@@ -6,7 +6,6 @@ I build trading infrastructure, tools that connect Claude to everyday apps, and 
 
 - [pretrade-risk-controls](https://github.com/zayansalman/pretrade-risk-controls): risk checks every order passes before it is sent
 - [polymarket-ems](https://github.com/zayansalman/polymarket-ems): execution management system for Polymarket, as a Python library
-- [ledger-recon](https://github.com/zayansalman/ledger-recon): reconcile a trade ledger against real venue fills
 - [feedwatch](https://github.com/zayansalman/feedwatch): market data health monitoring with incident runbooks
 - [polymarket-crypto](https://github.com/zayansalman/polymarket-crypto): a trading research lab that tested its own edge and published the negative result
 
